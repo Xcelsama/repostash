@@ -1,0 +1,14 @@
+{
+  "name": "repostash",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-06-01",
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "durable_objects": { "bindings": [{ "name": "STASH", "class_name": "StashObject" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["StashObject"] }],
+  // Not secret. Change these two. Secrets are added with: npx wrangler@4 secret put NAME
+  "vars": {
+    "GITHUB_OWNER": "your-github-username",
+    "GITHUB_REPO": "my-data",
+    "GITHUB_BRANCH": "main"
+  }
+}

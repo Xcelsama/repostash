@@ -1,0 +1,14 @@
+# Copy this file to .env (never commit .env).   Used by `npm run dev:cloudflare` (copy to .dev.vars).
+GITHUB_TOKEN=github_pat_xxxxxxxxx
+GITHUB_OWNER=your-github-username
+GITHUB_REPO=my-data
+GITHUB_BRANCH=main
+# Your dashboard password, 12+ characters
+ADMIN_PASSWORD=change-me-to-a-long-password
+# Optional: 32+ random characters, only needed for encrypted collections. Losing it loses that data.
+ENCRYPTION_KEY=
+# Optional: comma-separated websites allowed to call the API from a browser (default: any)
+ALLOWED_ORIGINS=*
+# Optional size limits in MB. Files: default 25, max 40. Collections: default 5, max 10.
+MAX_FILE_MB=25
+MAX_COLLECTION_MB=5

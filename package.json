@@ -1,0 +1,15 @@
+{
+  "name": "repostash",
+  "version": "0.1.0",
+  "description": "Use a private GitHub repository as a small backend: dashboard, API, keys, validation, history.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "demo": "node src/node.js --demo",
+    "start": "node src/node.js",
+    "test": "node --test test/*.test.js",
+    "dev:cloudflare": "npx wrangler@4 dev",
+    "deploy": "npx wrangler@4 deploy"
+  }
+}
